@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 404" width="880" height="404">
+<rect width="880" height="404" fill="#0b0f17"/>
+<text x="24" y="42" fill="#e8edf5" font-size="24" font-weight="bold">Feijoada for 10 hearty guests — kg by component</text>
+<text x="24" y="96" fill="#9fb0c7" font-size="16">meats</text><rect x="250" y="76" width="520" height="26" rx="8" fill="#f87171"/><text x="782" y="96" fill="#e8edf5" font-size="16" font-weight="bold">3.39</text>
+<text x="24" y="140" fill="#9fb0c7" font-size="16">black beans dry</text><rect x="250" y="120" width="179" height="26" rx="8" fill="#f87171"/><text x="441" y="140" fill="#e8edf5" font-size="16" font-weight="bold">1.17</text>
+<text x="24" y="184" fill="#9fb0c7" font-size="16">rice dry</text><rect x="250" y="164" width="160" height="26" rx="8" fill="#f87171"/><text x="422" y="184" fill="#e8edf5" font-size="16" font-weight="bold">1.04</text>
+<text x="24" y="228" fill="#9fb0c7" font-size="16">couve</text><rect x="250" y="208" width="120" height="26" rx="8" fill="#f87171"/><text x="382" y="228" fill="#e8edf5" font-size="16" font-weight="bold">0.78</text>
+<text x="24" y="272" fill="#9fb0c7" font-size="16">vinagrete</text><rect x="250" y="252" width="100" height="26" rx="8" fill="#f87171"/><text x="362" y="272" fill="#e8edf5" font-size="16" font-weight="bold">0.65</text>
+<text x="24" y="316" fill="#9fb0c7" font-size="16">torresmo</text><rect x="250" y="296" width="80" height="26" rx="8" fill="#f87171"/><text x="342" y="316" fill="#e8edf5" font-size="16" font-weight="bold">0.52</text>
+<text x="24" y="360" fill="#9fb0c7" font-size="16">farofa</text><rect x="250" y="340" width="71" height="26" rx="8" fill="#f87171"/><text x="333" y="360" fill="#e8edf5" font-size="16" font-weight="bold">0.46</text>
+</svg>
