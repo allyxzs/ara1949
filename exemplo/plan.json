@@ -1,0 +1,5 @@
+{
+  "guests": 10,
+  "appetite": "hearty",
+  "include_offal": false
+}
